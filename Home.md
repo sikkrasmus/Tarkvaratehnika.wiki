@@ -14,6 +14,12 @@ Vue.js, Java, Gradle, Spring Boot, MySQL/PostgreSQL
      - API võimekuse hindamine, võimalik et vaja kasutada ka teisi API-sid data saamiseks
      - Lihtsama data kuvamine, coinid ja hetkehind, ilma ajaloota.
 
+#Kasutajalood
+1) Tavakasutaja tahab mugavalt süsteemis toimetada, et tal oleks lihtne jälgida oma hetkeseisu investeeringutest.
+2) Tavakasutaja tahab luua keskkonnas privaatse konto, et kasutada süsteemi funktsionaalsust.
+3) Tavakasutaja tahab süsteemi siseneda, et luua endale oma portfoolio ja lisada portfooliosse coine.
+4) Tavakasutaja tahab ilma süsteemi sisenemata saada ülevaate hekte hindadest ja olemasolevatest coinidest.
+
 ## 2. Iteratsioon
 * Portfoolio tegemine 
     * Väärtus kokku - erinevates valuutades
