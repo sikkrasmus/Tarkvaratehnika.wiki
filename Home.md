@@ -15,12 +15,12 @@ Vue.js, Java, Gradle, Spring Boot, MySQL/PostgreSQL
      - Lihtsama data kuvamine, coinid ja hetkehind, ilma ajaloota.
 
 #Kasutajalood
-1) Tavakasutaja tahab mugavalt süsteemis toimetada, et tal oleks lihtne jälgida oma hetkeseisu investeeringutest. Vastutaja: Saamuel, Mahuhinnang: 4, Tähtaeg: Märts
-2) Tavakasutaja tahab luua keskkonnas privaatse konto, et kasutada süsteemi funktsionaalsust.
+1) Kasutaja tahab mugavalt süsteemis toimetada, et tal oleks lihtne jälgida oma hetkeseisu investeeringutest. Vastutaja: Saamuel, Mahuhinnang: 4, Tähtaeg: Märts
+2) Kasutaja tahab luua keskkonnas privaatse konto, et kasutada süsteemi funktsionaalsust.
 Vastutaja: Rasmus, Mahuhinnang: 1, Tähtaeg: Märts
-3) Tavakasutaja tahab süsteemi siseneda, et luua endale oma portfoolio ja lisada portfooliosse coine.
+3) Kasutaja tahab süsteemi siseneda, et luua endale oma portfoolio ja lisada portfooliosse coine.
 Vastutaja: Reio, Mahuhinnang: 4, Tähtaeg: Märts
-4) Tavakasutaja tahab ilma süsteemi sisenemata saada ülevaate hekte hindadest ja olemasolevatest coinidest.
+4) Kasutaja tahab ilma süsteemi sisenemata saada ülevaate hekte hindadest ja olemasolevatest coinidest.
 Vastutaja: Rasmus, Mahuhinnang: 3, Tähtaeg: Märts
 
 Tehtud töö:
