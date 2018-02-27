@@ -24,9 +24,9 @@ Vastutaja: Reio, Mahuhinnang: 4, Tähtaeg: Märts
 Vastutaja: Rasmus, Mahuhinnang: 3, Tähtaeg: Märts
 
 Tehtud töö:
-Reio: Springi ühendus, MySQL ühendused jne, projecti set-up, registreerimine, sisselogimine
-Saamuel: Esialgne frontend
-Rasmus: Wiki täiendus
+* Reio: Springi ühendus, MySQL ühendused jne, projecti set-up, registreerimine, sisselogimine
+* Saamuel: Esialgne frontend
+* Rasmus: Wiki täiendus
 
 ## 2. Iteratsioon
 * Portfoolio tegemine 
