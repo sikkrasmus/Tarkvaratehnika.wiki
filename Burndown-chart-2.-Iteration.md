@@ -1,1 +1,1 @@
-![Burndown chart](Tarkvaratehnika/Screen Shot 2018-04-09 at 18.45.54.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/Screen%20Shot%202018-04-09%20at%2018.45.54.png)
