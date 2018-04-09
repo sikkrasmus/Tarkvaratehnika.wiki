@@ -1,1 +1,1 @@
-![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/Screen%20Shot%202018-04-09%20at%2018.45.54.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/burndown_chart_2_iteration.png)
