@@ -1,1 +1,1 @@
-[Burndown chart](https://imgur.com/a/ixz95)
+![Burndown chart](Tarkvaratehnika/Screen Shot 2018-04-09 at 18.45.54.png)
