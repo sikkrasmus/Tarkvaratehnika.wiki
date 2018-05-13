@@ -1,0 +1,5 @@
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k1.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k2.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k3.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k4.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k5.png)
