@@ -1,1 +1,1 @@
-![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k5.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/product_test/k1.PNG)
