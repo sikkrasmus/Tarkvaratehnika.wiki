@@ -1,0 +1,1 @@
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/charts/addcoin_uml.png)
