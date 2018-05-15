@@ -1,3 +1,2 @@
 3. Iteratsiooni burndown
-
-![](Tarkvaratehnika/charts/3 iteratsioon.png)
+![](https://github.com/sikkrasmus/Tarkvaratehnika/blob/master/charts/3 iteratsioon.png)
